@@ -1,0 +1,58 @@
+# =========================
+# Dependencies
+# =========================
+node_modules/
+
+# =========================
+# Build / output
+# =========================
+dist/
+build/
+out/
+
+# =========================
+# Logs
+# =========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Runtime / generated audio
+# (VERY relevant for your project)
+# =========================
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.tmp
+audio-cache/
+tts-cache/
+output/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor files
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Optional: FFmpeg artifacts
+# =========================
+*.m4a
+*.aac
+*.mp4
